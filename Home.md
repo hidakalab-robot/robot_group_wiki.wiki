@@ -7,10 +7,10 @@ Welcome to the robot-group wiki!
 
 # 目次
 1. [Ubuntu](#Ubuntu)
-  * [デバイスを接続したときに毎回chmodしなくて良くなる](#デバイスを接続したときに毎回chmodしなくて良くなる)
+   * [デバイスを接続したときに毎回chmodしなくて良くなる](#デバイスを接続したときに毎回chmodしなくて良くなる)
 
 2. [ROS](#ROS)
-  * [roslaunchでシェルスクリプトを起動する](#roslaunchでシェルスクリプトを起動する)
+   * [roslaunchでシェルスクリプトを起動する](#roslaunchでシェルスクリプトを起動する)
 
 
 # Ubuntu
