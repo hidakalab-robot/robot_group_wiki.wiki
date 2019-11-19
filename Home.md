@@ -2,6 +2,7 @@ Welcome to the robot-group wiki!
 
 # 編集の注意
 文章は Markdown で記述してください。
+項目タイトルに半角スペースがあるとリンクに出来ません。
 ## Markdown の記述方法
   * 改行 : 半角スペース2つ もしくは 空行1つ
 
@@ -11,6 +12,9 @@ Welcome to the robot-group wiki!
 
 2. [ROS](#ROS)
    * [roslaunchでシェルスクリプトを起動する](#roslaunchでシェルスクリプトを起動する)
+   * [rostopic_echoで表示するときに配列の要素を省略する](#rostopic_echoで表示するときに配列の要素を省略する)
+   * [rostopic_echoで特定のメンバーのみ表示する](#rostopic_echoで特定のメンバーのみ表示する)
+   * [rostopic_echoで特定条件を満たす場合のみ表示する](#rostopic_echoで特定条件を満たす場合のみ表示する)
 
 
 # Ubuntu
@@ -29,3 +33,30 @@ sudoを要求するスクリプトはエラーが出て実行できませんで�
 ```
 <node pkg="package-name" type="shellscript-name.sh" name="shellscript-name"/> 
 ```
+## rostopic_echoで表示するときに配列の要素を省略する
+地図や画像など配列に要素数が多いtopicを表示するときに便利  
+省略すると data: "<array type: int8, length: 290160>"  のような表示になる
+* /map topicの配列要素を省略して表示
+```
+$ rostopic echo --noarr /map
+```
+
+## rostopic_echoで特定のメンバーのみ表示する
+メッセージのメンバーにアクセスするときの"."が"/"になる  
+* /odom topicのheaderのみ表示
+```
+$ rostopic echo /odom/header
+```
+* /tf topicのtransforms[0].headerのみ表示
+```
+$ rostopic echo /tf/transforms[0]/header
+```
+
+## rostopic_echoで特定条件を満たす場合のみ表示する
+* /tf topicでchild_frame_idが/odomの場合のみ表示  
+変数 m がtopicのメッセージになっている  
+※frame_idは先頭に"/"が付いている場合と無い場合があるので注意
+```
+$ rostopic echo --filter "m.transforms[0].child_frame_id == '/odom'" /tf
+```
+
