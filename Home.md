@@ -15,6 +15,7 @@ Welcome to the robot-group wiki!
    * [rostopic_echoで表示するときに配列の要素を省略する](#rostopic_echoで表示するときに配列の要素を省略する)
    * [rostopic_echoで特定のメンバーのみ表示する](#rostopic_echoで特定のメンバーのみ表示する)
    * [rostopic_echoで特定条件を満たす場合のみ表示する](#rostopic_echoで特定条件を満たす場合のみ表示する)
+   * [rostopic_echoから直接ファイルに出力](#rostopic_echoから直接ファイルに出力)
 
 
 # Ubuntu
@@ -60,3 +61,14 @@ $ rostopic echo /tf/transforms[0]/header
 $ rostopic echo --filter "m.transforms[0].child_frame_id == '/odom'" /tf
 ```
 
+## rostopic_echoから直接ファイルに出力
+-p オプションを使う
+* /odomを~/Desktop/odom.csvに出力  
+```
+$ rostopic echo -p /odom > ~/Desktop/odom.csv
+```
+
+* /poseのposition.xのみ~/Desktop/pose_x.csvに出力  
+```
+$ rostopic echo -p /pose/position/x > ~/Desktop/pose_x.csv
+```
