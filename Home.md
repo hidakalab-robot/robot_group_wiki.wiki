@@ -3,12 +3,14 @@ Welcome to the robot-group wiki!
 # 編集の注意
 文章は Markdown で記述してください。  
 また、項目タイトルに半角スペースがあるとリンクに出来ません。
-## Markdown の記述方法
+## Markdown の記述方法 ([参考リンク](https://qiita.com/Blueman81/items/72ca43681d16d44e21ad))  
   * 改行 : 半角スペース2つ もしくは 空行1つ
+  * 空行を複数入れたいときは\<br\>を使う
 
 # 目次
 1. [Ubuntu](#Ubuntu)
    * [デバイスを接続したときに毎回chmodしなくて良くなる](#デバイスを接続したときに毎回chmodしなくて良くなる)
+   * [スクリーンショットの撮影範囲を指定する](#スクリーンショットの撮影範囲を指定する)
 
 2. [ROS](#ROS)
    * [roslaunchでシェルスクリプトを起動する](#roslaunchでシェルスクリプトを起動する)
@@ -28,7 +30,14 @@ $ sudo usermod -a -G dialout USER
 ```
 **USER**の部分はデバイスにアクセスするユーザーの名前 (ex. ros, nvidia,...etc)
 
+## スクリーンショットの撮影範囲を指定する
+Shiftキーを押しながらPrintScreenキーを押すと十字が出るので、それで範囲を指定
 
+<br>
+<br>
+<br>
+<br>
+  
 # ROS
 ## roslaunchでシェルスクリプトを起動する
 事前にスクリプトファイルに実行権限をつけること  
@@ -103,7 +112,7 @@ $ rosbag filter A.bag A_filtered.bag "topic == '/odom' and m.pose.pose.position.
 ```
 $ rosbag play -s 500 -u 10 -l A.bag
 ```
-## rosbagのデータを使うときtfやmessege_filterが上手く動かない
+## rosbagのデータを使うときtfやmessage_filterが上手く動かない
 おそらくbagファイルを作成したときとプログラムを実行したときの時刻が違うことが原因  
 * sim_timeとrosbagのclockオプションを使う
 ```
