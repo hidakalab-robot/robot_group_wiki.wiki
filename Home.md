@@ -1,8 +1,8 @@
 Welcome to the robot-group wiki!
 
 # 編集の注意
-文章は Markdown で記述してください。
-項目タイトルに半角スペースがあるとリンクに出来ません。
+文章は Markdown で記述してください。  
+また、項目タイトルに半角スペースがあるとリンクに出来ません。
 ## Markdown の記述方法
   * 改行 : 半角スペース2つ もしくは 空行1つ
 
@@ -16,6 +16,7 @@ Welcome to the robot-group wiki!
    * [rostopic_echoで特定のメンバーのみ表示する](#rostopic_echoで特定のメンバーのみ表示する)
    * [rostopic_echoで特定条件を満たす場合のみ表示する](#rostopic_echoで特定条件を満たす場合のみ表示する)
    * [rostopic_echoから直接ファイルに出力](#rostopic_echoから直接ファイルに出力)
+   * [rosbag_filterで複数の条件を指定](#rosbag_filterで複数の条件を指定)
 
 
 # Ubuntu
