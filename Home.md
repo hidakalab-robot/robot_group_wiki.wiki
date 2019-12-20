@@ -18,6 +18,7 @@ Welcome to the robot-group wiki!
    * [rostopic_echoから直接ファイルに出力](#rostopic_echoから直接ファイルに出力)
    * [rosbag_filterで複数の条件を指定](#rosbag_filterで複数の条件を指定)
    * [rosbag_playでABループ](#rosbag_playでABループ)
+   * [rosbagのデータを使うときtfやmessege_filterが上手く動かない](#rosbagのデータを使うときtfやmessege_filterが上手く動かない)
 
 # Ubuntu
 ## デバイスを接続したときに毎回chmodしなくて良くなる
@@ -101,4 +102,13 @@ $ rosbag filter A.bag A_filtered.bag "topic == '/odom' and m.pose.pose.position.
 * bagファイルの500秒地点から10秒間を無限ループ
 ```
 $ rosbag play -s 500 -u 10 -l A.bag
+```
+## rosbagのデータを使うときtfやmessege_filterが上手く動かない
+おそらくbagファイルを作成したときとプログラムを実行したときの時刻が違うことが原因  
+* sim_timeとrosbagのclockオプションを使う
+```
+$ rosparam set /use_sim_time true
+```
+```
+$ rosbag play --clock A.bag
 ```
