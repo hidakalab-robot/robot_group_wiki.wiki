@@ -73,3 +73,21 @@ $ rostopic echo -p /odom > ~/Desktop/odom.csv
 ```
 $ rostopic echo -p /pose/position/x > ~/Desktop/pose_x.csv
 ```
+
+## rosbag_filterで複数の条件を指定
+基本的な事項は[ROSwiki](http://wiki.ros.org/rosbag/Commandline#rosbag_filter)をチェック  
+\<expression\>の部分にpython形式の条件式(&&と|| ではなく andとorを使う)を書く
+* topicと時間でフィルタ
+```
+$ rosbag filter A.bag A_filtered.bag "topic == '/odom' and t.to_sec() <= 1284703931.86"
+```
+
+* 複数のtopicでフィルタ
+```
+$ rosbag filter A.bag A_filtered.bag "topic == '/odom' or topic == '/map'"
+```
+
+* topicのデータがある条件を満たしているかどうかでフィルタ
+```
+$ rosbag filter A.bag A_filtered.bag "topic == '/odom' and m.pose.pose.position.x > 0"
+```
