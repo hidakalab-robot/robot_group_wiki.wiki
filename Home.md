@@ -20,7 +20,7 @@ Welcome to the robot-group wiki!
    * [rostopic_echoから直接ファイルに出力](#rostopic_echoから直接ファイルに出力)
    * [rosbag_filterで複数の条件を指定](#rosbag_filterで複数の条件を指定)
    * [rosbag_playでABループ](#rosbag_playでABループ)
-   * [rosbagのデータを使うときtfやmessege_filterが上手く動かない](#rosbagのデータを使うときtfやmessege_filterが上手く動かない)
+   * [rosbagのデータを使うときtfやmessage_filterが上手く動かない](#rosbagのデータを使うときtfやmessage_filterが上手く動かない)
 
 # Ubuntu
 ## デバイスを接続したときに毎回chmodしなくて良くなる
@@ -35,6 +35,9 @@ Shiftキーを押しながらPrintScreenキーを押すと十字が出るので�
 
 <br>
 <br>
+
+[目次に戻る](#目次)
+
 <br>
 <br>
   
@@ -121,3 +124,8 @@ $ rosparam set /use_sim_time true
 ```
 $ rosbag play --clock A.bag
 ```
+
+<br>
+<br>
+
+[目次に戻る](#目次)
