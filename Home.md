@@ -17,7 +17,7 @@ Welcome to the robot-group wiki!
    * [rostopic_echoで特定条件を満たす場合のみ表示する](#rostopic_echoで特定条件を満たす場合のみ表示する)
    * [rostopic_echoから直接ファイルに出力](#rostopic_echoから直接ファイルに出力)
    * [rosbag_filterで複数の条件を指定](#rosbag_filterで複数の条件を指定)
-
+   * [rosbag_playでABループ](#rosbag_playでABループ)
 
 # Ubuntu
 ## デバイスを接続したときに毎回chmodしなくて良くなる
@@ -76,7 +76,7 @@ $ rostopic echo -p /pose/position/x > ~/Desktop/pose_x.csv
 
 ## rosbag_filterで複数の条件を指定
 基本的な事項は[ROSwiki](http://wiki.ros.org/rosbag/Commandline#rosbag_filter)をチェック  
-\<expression\>の部分にpython形式の条件式(&&と|| ではなく andとorを使う)を書く
+\<expression\>の部分にpython形式の条件式( &&と|| ではなく andとor を使う )を書く
 * topicと時間でフィルタ
 ```
 $ rosbag filter A.bag A_filtered.bag "topic == '/odom' and t.to_sec() <= 1284703931.86"
@@ -90,4 +90,15 @@ $ rosbag filter A.bag A_filtered.bag "topic == '/odom' or topic == '/map'"
 * topicのデータがある条件を満たしているかどうかでフィルタ
 ```
 $ rosbag filter A.bag A_filtered.bag "topic == '/odom' and m.pose.pose.position.x > 0"
+```
+
+## rosbag_playでABループ
+-s : 再生開始時間(bagファイルの先頭が0秒地点)の指定  
+-u : t秒間だけ再生  
+-l : 再生終了後ループ  
+を組み合わせる
+
+* bagファイルの500秒地点から10秒間を無限ループ
+```
+$ rosbag play -s 500 -u 10 -l A.bag
 ```
