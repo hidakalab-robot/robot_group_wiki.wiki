@@ -13,6 +13,7 @@ Welcome to the robot-group wiki!
    * [スクリーンショットの撮影範囲を指定する](#スクリーンショットの撮影範囲を指定する)
 
 2. [ROS](#ROS)
+   * [roscoreやroslaunchの実行が遅い](#roscoreやroslaunchの実行が遅い)
    * [roslaunchでシェルスクリプトを起動する](#roslaunchでシェルスクリプトを起動する)
    * [rostopic_echoで表示するときに配列の要素を省略する](#rostopic_echoで表示するときに配列の要素を省略する)
    * [rostopic_echoで特定のメンバーのみ表示する](#rostopic_echoで特定のメンバーのみ表示する)
@@ -42,6 +43,11 @@ Shiftキーを押しながらPrintScreenキーを押すと十字が出るので�
 <br>
   
 # ROS
+## roscoreやroslaunchの実行が遅い
+* おそらくmasterとの通信が上手くいってないことが原因  
+ROS_MASTER_URIやROS_HOSTNAMEの設定、通信状況の見直しをしてください  
+単独のPCで実行する場合はROS_MASTER_URIとROS_HOSTNAMEをコメントアウトするのがおすすめ(自動的にlocalhostで実行される)
+
 ## roslaunchでシェルスクリプトを起動する
 事前にスクリプトファイルに実行権限をつけること  
 sudoを要求するスクリプトはエラーが出て実行できませんでした
