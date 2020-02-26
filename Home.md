@@ -24,7 +24,7 @@ Welcome to the robot-group wiki!
    * [rosbagのデータを使うときtfやmessage_filterが上手く動かない](#rosbagのデータを使うときtfやmessage_filterが上手く動かない)
    * [RTAB-MAPで設定出来るパラメータ一覧](#RTAB-MAPで設定出来るパラメータ一覧)
 
-3. [その他・リンク](#その他・リンク)
+3. [役立つリンク](#役立つリンク)
 
 # Ubuntu
 ## デバイスを接続したときに毎回chmodしなくて良くなる
@@ -137,6 +137,21 @@ $ rosbag play --clock A.bag
 ## RTAB-MAPで設定出来るパラメータ一覧
 [リンク](https://github.com/introlab/rtabmap/blob/master/corelib/include/rtabmap/core/Parameters.h) に書いてあります  
 それぞれのパラメータの意味はよく分からないので雰囲気で利用してください(一応パラメータごとにコメントが付いています)
+
+<br>
+<br>
+
+[目次に戻る](#目次)
+
+<br>
+<br>
+
+# 役立つリンク
+* GUIでLatexの表を作れるサイト - TablesGenerator
+[http://www.tablesgenerator.com/latex_tables](http://www.tablesgenerator.com/latex_tables)
+
+* フローチャートが作れるサイト- draw.io
+[https://www.draw.io/](https://www.draw.io/)
 
 <br>
 <br>
