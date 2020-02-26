@@ -24,6 +24,8 @@ Welcome to the robot-group wiki!
    * [rosbagのデータを使うときtfやmessage_filterが上手く動かない](#rosbagのデータを使うときtfやmessage_filterが上手く動かない)
    * [RTAB-MAPで設定出来るパラメータ一覧](#RTAB-MAPで設定出来るパラメータ一覧)
 
+3. [その他・リンク](#その他・リンク)
+
 # Ubuntu
 ## デバイスを接続したときに毎回chmodしなくて良くなる
 以下のコマンドを一回入力すると以後chmodしなくてもデバイスにアクセスできる([参考](http://answers.ros.org/question/63813/how-can-i-shell-programming-in-launch-file/))
