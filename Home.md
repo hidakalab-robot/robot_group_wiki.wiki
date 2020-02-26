@@ -22,6 +22,7 @@ Welcome to the robot-group wiki!
    * [rosbag_filterで複数の条件を指定](#rosbag_filterで複数の条件を指定)
    * [rosbag_playでABループ](#rosbag_playでABループ)
    * [rosbagのデータを使うときtfやmessage_filterが上手く動かない](#rosbagのデータを使うときtfやmessage_filterが上手く動かない)
+   * [RTAB-MAPで設定出来るパラメータ一覧](#RTAB-MAPで設定出来るパラメータ一覧)
 
 # Ubuntu
 ## デバイスを接続したときに毎回chmodしなくて良くなる
@@ -130,6 +131,10 @@ $ rosparam set /use_sim_time true
 ```
 $ rosbag play --clock A.bag
 ```
+
+## RTAB-MAPで設定出来るパラメータ一覧
+[リンク](https://github.com/introlab/rtabmap/blob/master/corelib/include/rtabmap/core/Parameters.h) に書いてあります  
+それぞれのパラメータの意味はよく分からないので雰囲気で利用してください(一応パラメータごとにコメントが付いています)
 
 <br>
 <br>
