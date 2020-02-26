@@ -2,7 +2,9 @@ Welcome to the robot-group wiki!
 
 # 編集の注意
 文章は Markdown で記述してください。  
-また、項目タイトルに半角スペースがあるとリンクに出来ません。
+また、項目タイトルに半角スペースがあるとリンクに出来ません。  
+ここを見ても大抵解決しないと思うのでインターネットで検索しよう(検索は英語推奨)(大体answers.ros.orgで既に質問されてる)
+
 ## Markdown の記述方法 ([参考リンク](https://qiita.com/Blueman81/items/72ca43681d16d44e21ad))  
   * 改行 : 半角スペース2つ もしくは 空行1つ
   * 空行を複数入れたいときは\<br\>を使う
@@ -153,6 +155,9 @@ $ rosbag play --clock A.bag
 * フローチャートが作れるサイト- draw.io
 [https://www.draw.io/](https://www.draw.io/)
 
+* 3回鳴らせる発表練習用タイマー - TimeKeeper
+[https://maruta.github.io/timekeeper/#t1=7:00&t2=10:00&t3=15:00](https://maruta.github.io/timekeeper/#t1=7:00&t2=10:00&t3=15:00)  
+URLのt1=, t2, t3= の部分を書き換えると鳴らす時間を変えられる
 <br>
 <br>
 
