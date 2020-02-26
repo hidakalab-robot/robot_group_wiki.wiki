@@ -15,6 +15,7 @@ Welcome to the robot-group wiki!
    * [スクリーンショットの撮影範囲を指定する](#スクリーンショットの撮影範囲を指定する)
 
 2. [ROS](#ROS)
+   * [ros-kinetic簡単インストールスクリプト](#ros-kinetic簡単インストールスクリプト)
    * [roscoreやroslaunchの実行が遅い](#roscoreやroslaunchの実行が遅い)
    * [roslaunchでシェルスクリプトを起動する](#roslaunchでシェルスクリプトを起動する)
    * [rostopic_echoで表示するときに配列の要素を省略する](#rostopic_echoで表示するときに配列の要素を省略する)
@@ -48,6 +49,18 @@ Shiftキーを押しながらPrintScreenキーを押すと十字が出るので�
 <br>
   
 # ROS
+## ros-kinetic簡単インストールスクリプト
+* ubuntu16をインストールした後、次のコマンドを実行する(場合によっては使えなくなってるかもしれません)
+* ros-kinetic, turtlebot, その他ツールのセットアップをやってくれます(多分)
+
+```
+$ sudo apt install curl
+
+$ bash <(curl -sL https://raw.githubusercontent.com/Yuki-Narita/my_ros_setup/master/ros_setup.sh)
+```
+修正する場合、スクリプトは[https://github.com/Yuki-Narita/my_ros_setup](https://github.com/Yuki-Narita/my_ros_setup)においてあります
+
+
 ## roscoreやroslaunchの実行が遅い
 * おそらくmasterとの通信が上手くいってないことが原因  
 ROS_MASTER_URIやROS_HOSTNAMEの設定、通信状況の見直しをしてください  
